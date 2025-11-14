@@ -1,0 +1,233 @@
+MMUSCI1 - UE2 S1 M1 IPA Sciences infirmières et pratique avancée
+Master IPA M1
+Semestre 1
+
+
+L'intégration de l'Infirmier en Pratique Avancée dans le suivi des patients atteints de sclérose en plaques stabilisée :
+Enjeux cliniques, éthiques et organisationnels
+
+
+═══════════════════════════════════════════════════════════════════════════
+I. INTRODUCTION
+═══════════════════════════════════════════════════════════════════════════
+
+« La mesure de toute société se trouve dans la manière dont elle traite ses membres les plus vulnérables » — Mahatma Gandhi. Cette citation résonne avec une acuité particulière lorsqu'il s'agit de la prise en charge des personnes atteintes de maladies chroniques neurologiques, notamment la sclérose en plaques (SEP), dont la complexité clinique et l'impact psychosocial exigent une approche de soins intégrée, humaniste et scientifiquement fondée.
+
+Dans un contexte sanitaire mondial marqué par la transition épidémiologique vers les maladies chroniques non transmissibles, la SEP occupe une place singulière. Définie comme une affection inflammatoire, démyélinisante et neurodégénérative du système nerveux central, elle touche approximativement 2,8 millions de personnes à travers le monde, avec une prévalence estimée à 120 000 cas en France (Portaccio et al., 2024 ; Filippi et al., 2018). Les données épidémiologiques françaises récentes révèlent une augmentation significative de 30% de la prévalence au cours de la dernière décennie, traduisant à la fois l'amélioration des techniques diagnostiques, l'allongement de l'espérance de vie des patients grâce aux thérapies modificatrices de la maladie, et possiblement l'influence de facteurs environnementaux encore insuffisamment élucidés (Portaccio et al., 2024).
+
+Cette croissance épidémiologique s'accompagne d'une transformation profonde du visage clinique de la SEP. Si historiquement perçue comme une pathologie invalidante à progression inéluctable, la SEP connaît aujourd'hui, grâce aux avancées thérapeutiques majeures de la dernière décennie — notamment avec l'introduction des anticorps monoclonaux anti-CD20 et des modulateurs de récepteurs de sphingosine-1-phosphate — une redéfinition de son pronostic fonctionnel (de Sèze et al., 2023). Néanmoins, cette "stabilisation" clinique, souvent invoquée dans le langage médical contemporain, ne doit pas masquer la persistance de besoins complexes et évolutifs chez ces patients. La stabilisation n'équivaut pas à la guérison, mais désigne plutôt une période durant laquelle la maladie ne présente pas de signes actifs de progression ou de poussées, tout en nécessitant un suivi clinique, biologique et éducatif rigoureux pour prévenir les décompensations et maintenir la qualité de vie (Jouvenot et al., 2024).
+
+Comme le soulignait le philosophe Paul Ricœur, « souffrir, c'est toujours souffrir de ne pas pouvoir dire ce que l'on souffre » (Ricœur, 1990). Dans le contexte de la SEP, cette difficulté narrative se double d'une invisibilité symptomatique : fatigue chronique, troubles cognitifs subtils, perturbations vésico-sphinctériennes ou altérations de l'humeur sont autant de manifestations silencieuses qui échappent souvent aux grilles d'évaluation médicales standardisées, mais qui affectent profondément l'existence quotidienne des patients (Braley & Chervin, 2010). Cette réalité clinique et existentielle justifie l'impératif d'une approche de soins qui dépasse le seul contrôle pharmacologique de l'inflammation pour embrasser une perspective holistique, centrée sur la personne dans sa globalité bio-psycho-sociale.
+
+C'est précisément dans ce contexte que s'inscrit l'émergence et le développement de l'Infirmier en Pratique Avancée (IPA) en France. Institué par le décret n° 2018-629 du 18 juillet 2018, complété par les arrêtés subséquents de 2019 et 2020, le statut d'IPA représente une innovation organisationnelle et professionnelle majeure dans le paysage sanitaire français (Ministère de la Santé et de la Prévention, 2018). Reconnu au niveau Master universitaire, l'IPA dispose d'une autonomie clinique élargie incluant l'évaluation initiale et de suivi, la prescription sous protocole, le renouvellement de traitements chroniques, ainsi que la coordination interprofessionnelle (Ambrosino, 2019 ; Schober, 2024).
+
+Cette évolution professionnelle s'inscrit dans un mouvement international de reconnaissance des compétences infirmières avancées. Depuis plusieurs décennies, les pays anglo-saxons — notamment les États-Unis, le Canada, le Royaume-Uni et l'Australie — ont intégré les Advanced Practice Nurses (APN) ou Nurse Practitioners (NP) au cœur de leurs systèmes de santé, avec des résultats probants en termes d'accessibilité, de qualité et de continuité des soins (Schober, 2024). Le Conseil International des Infirmiers définit l'infirmière en pratique avancée comme « une infirmière diplômée qui a acquis des connaissances théoriques, le savoir-faire nécessaire aux prises de décisions complexes, de même que les compétences cliniques indispensables à la pratique avancée de sa profession » (International Council of Nurses, 2008).
+
+Néanmoins, une question centrale persiste et structure la problématique de la présente revue narrative : l'IPA mention « pathologies chroniques stabilisées », dans son périmètre réglementaire actuel défini par l'arrêté du 18 juillet 2018, est-il légitimement et légalement en mesure de prendre en charge la sclérose en plaques ? En effet, la SEP ne figure pas explicitement dans la liste exhaustive des pathologies chroniques stabilisées mentionnées à l'article R. 4301-2 du Code de la santé publique, laquelle comprend : l'accident vasculaire cérébral, les artériopathies chroniques, les cardiopathies et maladies coronaires, le diabète de type 1 et 2, l'insuffisance respiratoire chronique, la maladie d'Alzheimer et autres démences, la maladie de Parkinson, et l'épilepsie (Légifrance, 2018).
+
+Cette apparente exclusion soulève des interrogations fondamentales tant sur le plan juridique qu'éthique et clinique. Comment justifier l'intervention d'un IPA dans le suivi d'une pathologie non listée ? Existe-t-il des cadres réglementaires internationaux permettant aux infirmiers en pratique avancée ou aux infirmières spécialisées de prendre en charge la SEP ailleurs dans le monde ? Quels enseignements peut-on tirer de ces expériences internationales pour éclairer la situation française ? Et plus globalement, quelles sont les conditions cliniques, éthiques et organisationnelles permettant d'envisager sereinement l'intégration de l'IPA dans le parcours de soins des patients atteints de SEP stabilisée ?
+
+La présente revue narrative se propose d'explorer ces questions avec rigueur et profondeur, en s'appuyant sur le cadre méthodologique défini par Framarin et Déry (2021), qui soulignent que la revue narrative permet d'articuler savoirs scientifiques, repères institutionnels et réflexions professionnelles pour soutenir une évolution du soin fondée sur la preuve et l'expérience. Comme le rappelait Aristote, « le tout est plus que la somme de ses parties » — et c'est précisément cette perspective systémique et intégrative que nous souhaitons adopter pour appréhender la complexité de l'intégration de l'IPA dans la prise en charge de la SEP.
+
+Cette revue s'articulera selon une logique progressive et cumulative visant à établir une démonstration rigoureuse et étayée. Dans un premier temps, nous présenterons une analyse approfondie de la sclérose en plaques, en exposant sa définition clinique, ses caractéristiques épidémiologiques, sa physiopathologie, ses formes évolutives et ses manifestations cliniques. Cette première pierre de l'édifice conceptuel est indispensable pour saisir la complexité de la maladie et les besoins spécifiques qu'elle génère.
+
+Dans un deuxième temps, nous développerons le concept de « pathologies chroniques stabilisées », en explorant sa définition réglementaire, son ancrage dans les orientations de santé publique relatives aux maladies chroniques non transmissibles, et sa traduction opérationnelle dans le système de soins français. Cette clarification terminologique et conceptuelle est essentielle pour comprendre le périmètre d'intervention de l'IPA.
+
+Dans un troisième temps, nous établirons le lien entre la sclérose en plaques et les pathologies chroniques stabilisées, en interrogeant la place que pourrait ou devrait occuper la SEP dans cette catégorie nosologique, et en analysant les raisons de son absence dans la liste réglementaire actuelle.
+
+Dans un quatrième temps, nous présenterons de manière détaillée l'Infirmier en Pratique Avancée, en retraçant l'historique de sa création en France, en exposant son cadre réglementaire, ses compétences, sa formation universitaire et son positionnement dans le système de santé.
+
+Dans un cinquième temps, nous nous intéresserons spécifiquement à la mention « pathologies chroniques stabilisées et polypathologies courantes en soins primaires », en détaillant les missions, les actes autorisés et le périmètre d'intervention de l'IPA dans ce champ.
+
+Dans un sixième temps, et c'est le cœur de notre démonstration, nous établirons le lien entre l'IPA mention pathologies chroniques stabilisées et la prise en charge de la SEP, en mobilisant les données de la littérature internationale, les expériences de terrain françaises et les cadres théoriques infirmiers pour argumenter en faveur — ou en défaveur — de cette intégration.
+
+Enfin, nous présenterons un cadre conceptuel infirmier solide, une méthodologie de revue narrative rigoureuse, des résultats structurés issus de l'analyse de la littérature, une discussion critique et des perspectives d'évolution.
+
+Cette architecture argumentative vise à démontrer, de manière solidement étayée, que l'IPA en pathologies chroniques stabilisées dispose des compétences cliniques, relationnelles et organisationnelles nécessaires pour contribuer significativement à la prise en charge des patients atteints de SEP stabilisée, et que cette intégration, loin d'être une dérive de périmètre, représente une réponse cohérente aux besoins des patients et aux enjeux contemporains du système de santé.
+
+Comme le disait Florence Nightingale, pionnière des soins infirmiers modernes, « les soins infirmiers sont un art ; et s'ils doivent être élevés au rang d'un art, cela nécessite une dévotion aussi exclusive, une préparation aussi dure que n'importe quel travail de peintre ou de sculpteur » (Nightingale, 1860). C'est dans cet esprit de rigueur scientifique, d'exigence éthique et d'engagement humaniste que nous entreprenons cette revue narrative.
+
+
+═══════════════════════════════════════════════════════════════════════════
+II. LA SCLÉROSE EN PLAQUES : DÉFINITION, PRÉSENTATION ET CONSTATS CLINIQUES
+═══════════════════════════════════════════════════════════════════════════
+
+2.1. Définition et physiopathologie de la sclérose en plaques
+
+La sclérose en plaques constitue une affection neurologique complexe et hétérogène, dont la compréhension nécessite une approche à la fois biologique, clinique et épidémiologique. Selon la définition consensuelle établie par les experts internationaux, la SEP est une maladie inflammatoire chronique, démyélinisante et neurodégénérative du système nerveux central, caractérisée par une destruction focale et diffuse de la myéline et des axones sous l'effet d'un processus auto-immun (Filippi et al., 2018).
+
+Sur le plan physiopathologique, la SEP résulte d'une interaction complexe entre facteurs génétiques de susceptibilité et facteurs environnementaux déclenchants. L'hypothèse étiopathogénique dominante postule qu'une exposition environnementale précoce — possiblement virale, notamment par le virus d'Epstein-Barr — chez un individu génétiquement prédisposé déclenche une activation aberrante du système immunitaire dirigée contre les constituants de la myéline du système nerveux central (Filippi et al., 2018 ; Portaccio et al., 2024). Cette agression auto-immune conduit à la formation de plaques de démyélinisation disséminées dans le temps et dans l'espace, touchant préférentiellement la substance blanche périventriculaire, le tronc cérébral, le cervelet, la moelle épinière et les nerfs optiques.
+
+La démyélinisation entraîne un ralentissement ou un blocage de la conduction axonale, responsable des manifestations cliniques fonctionnelles. Parallèlement, un processus neurodégénératif primaire, partiellement indépendant de l'inflammation, conduit à une perte axonale progressive, corrélée au handicap irréversible observé dans les formes évolutives de la maladie (Filippi et al., 2018). Cette dualité inflammatoire-dégénérative explique la complexité thérapeutique et l'hétérogénéité pronostique de la SEP.
+
+2.2. Épidémiologie de la sclérose en plaques : données mondiales et françaises
+
+À l'échelle mondiale, la SEP affecte approximativement 2,8 millions de personnes, avec une répartition géographique inégale marquée par un gradient Nord-Sud bien établi : la prévalence est significativement plus élevée dans les régions tempérées de l'hémisphère Nord (Europe du Nord, Amérique du Nord, Sud de l'Australie) que dans les zones équatoriales (Multiple Sclerosis International Federation [MSIF], 2020). Cette distribution géographique suggère l'implication de facteurs environnementaux tels que l'exposition solaire et le statut vitaminique D, bien que la relation causale reste débattue (Portaccio et al., 2024).
+
+En France, les données épidémiologiques récentes issues de l'Assurance Maladie et de l'Observatoire Français de la Sclérose en Plaques (OFSEP) estiment la prévalence à environ 120 000 cas, soit approximativement 182 patients pour 100 000 habitants (Portaccio et al., 2024). L'incidence annuelle est évaluée à 5 000 nouveaux cas, correspondant à un taux d'incidence de 7 cas pour 100 000 habitants par an. De manière particulièrement significative, une étude française récente a documenté une augmentation de 30% de la prévalence sur la dernière décennie, témoignant à la fois de l'amélioration diagnostique et de l'allongement de la survie des patients sous traitements modificateurs de la maladie (Portaccio et al., 2024).
+
+Sur le territoire français, on observe une distribution géographique hétérogène avec une prévalence plus élevée dans les régions du Nord-Est comparativement au Sud-Ouest, confirmant l'existence d'un gradient géographique intranational dont les déterminants restent à élucider (Blein et al., 2018).
+
+La SEP touche préférentiellement les femmes avec un sex-ratio femmes/hommes de 3:1, et l'âge moyen au diagnostic se situe autour de 32 ans, faisant de cette pathologie la première cause de handicap neurologique non traumatique chez l'adulte jeune en France (Portaccio et al., 2024 ; Filippi et al., 2018). Cette caractéristique épidémiologique confère à la SEP un impact socio-économique majeur, touchant les individus durant leurs années de vie active, avec des répercussions sur l'emploi, la parentalité et le projet de vie.
+
+2.3. Formes cliniques et évolutives de la sclérose en plaques
+
+La SEP se caractérise par une hétérogénéité clinique et évolutive remarquable, justifiant une classification phénotypique établie par le comité d'experts internationaux et régulièrement révisée. Les critères diagnostiques de McDonald, révisés en 2024, permettent d'affirmer le diagnostic en démontrant une dissémination spatiale (lésions dans au moins deux localisations distinctes du système nerveux central) et temporelle (survenue de lésions à différents moments) (Thompson et al., 2018 ; Portaccio et al., 2024).
+
+On distingue classiquement quatre formes évolutives principales (Filippi et al., 2018 ; Tison et al., 2022) :
+
+**La forme récurrente-rémittente (SEP-RR)**, qui représente 85 à 90% des cas au moment du diagnostic, se caractérise par la survenue de poussées neurologiques aiguës ou subaiguës, définies comme l'apparition de nouveaux symptômes ou l'aggravation de symptômes préexistants durant au moins 24 heures en l'absence de fièvre ou d'infection, suivies d'une récupération complète ou partielle. Entre les poussées, la maladie demeure cliniquement stable sans progression du handicap.
+
+**La forme secondairement progressive (SEP-SP)** survient chez environ 50% des patients atteints initialement de SEP-RR, généralement après 10 à 15 ans d'évolution en l'absence de traitement de fond efficace. Elle se caractérise par une progression insidieuse et continue du handicap, avec ou sans poussées surajoutées. Cette transition vers la forme progressive témoigne du basculement d'un mécanisme inflammatoire prédominant vers un processus neurodégénératif irréversible (Filippi et al., 2018).
+
+**La forme primaire progressive (SEP-PP)**, qui concerne 10 à 15% des patients au moment du diagnostic, se manifeste d'emblée par une progression continue du handicap dès le début de la maladie, sans poussées distinctes. Cette forme touche plus fréquemment les hommes et débute généralement plus tardivement, vers 40-45 ans (Filippi et al., 2018).
+
+**Les formes progressives avec poussées (SEP-PPP)** représentent une variante rare caractérisée par une progression continue avec des épisodes de poussées surajoutées.
+
+2.4. Manifestations cliniques de la sclérose en plaques
+
+La symptomatologie de la SEP est protéiforme, reflétant la dissémination anatomique des lésions démyélinisantes au sein du système nerveux central. On distingue classiquement les symptômes visibles et les symptômes invisibles, ces derniers étant souvent négligés alors qu'ils impactent significativement la qualité de vie (Maillart, 2023 ; Redaelli et al., 2023).
+
+**Les manifestations neurologiques focales** incluent : les troubles visuels (baisse d'acuité visuelle, douleur oculaire, déficit campimétrique secondaire à une névrite optique rétrobulbaire, souvent révélatrice de la maladie) ; les troubles moteurs (déficit pyramidal, spasticité, parésie ou paraplégie dans les atteintes médullaires sévères) ; les troubles sensitifs (paresthésies, dysesthésies, syndrome pseudo-radiculaire, hypoesthésie) ; les troubles de la coordination et de l'équilibre (ataxie cérébelleuse, vertiges, tremblement d'action) ; les troubles sphinctériens (impériosité mictionnelle, dysurie, rétention urinaire, constipation, incontinence) ; les troubles sexuels (dysfonction érectile, troubles de la lubrification, diminution de la libido).
+
+**Les symptômes invisibles**, souvent sous-estimés, regroupent : la fatigue chronique invalidante, symptôme le plus fréquent touchant 75 à 90% des patients et constituant une plainte majeure impactant les activités quotidiennes (Braley & Chervin, 2010) ; les troubles cognitifs, présents chez 40 à 65% des patients, concernant principalement la mémoire de travail, la vitesse de traitement de l'information, les fonctions exécutives et l'attention soutenue (France Sclérose en plaques, 2024) ; les troubles de l'humeur, avec une prévalence élevée de dépression (jusqu'à 50% des patients) et d'anxiété ; les douleurs neuropathiques chroniques, présentes chez environ 50% des patients.
+
+Cette complexité symptomatique justifie une approche de prise en charge holistique et multiprofessionnelle, intégrant non seulement le contrôle de l'activité inflammatoire par les traitements de fond, mais également la gestion symptomatique, la rééducation fonctionnelle, le soutien psychologique et l'accompagnement social (Maillart, 2023).
+
+2.5. Diagnostic de la sclérose en plaques : de la suspicion clinique à la confirmation paraclinique
+
+Le diagnostic de SEP repose sur l'intégration de données cliniques, radiologiques et biologiques, conformément aux critères de McDonald révisés en 2024 (Portaccio et al., 2024 ; Thompson et al., 2018). La démarche diagnostique débute par une anamnèse soigneuse recherchant des antécédents de symptômes neurologiques transitoires, suivie d'un examen neurologique complet.
+
+L'imagerie par résonance magnétique (IRM) cérébrale et médullaire constitue l'examen paraclinique central, permettant d'objectiver les lésions démyélinisantes caractéristiques : hypersignaux de la substance blanche en séquence T2 et FLAIR, lésions en doigts de gant perpendiculaires aux ventricules (critères de Dawson), lésions juxtacorticales, infratentorielles et médullaires, prises de contraste témoignant de l'activité inflammatoire récente après injection de gadolinium (Filippi et al., 2018).
+
+L'analyse du liquide céphalorachidien (LCR), obtenue par ponction lombaire, recherche des bandes oligoclonales d'immunoglobulines G (présentes chez 85-95% des patients atteints de SEP) et une réaction inflammatoire lymphocytaire modérée, permettant d'étayer le diagnostic différentiel face aux multiples diagnostics mimant la SEP (Filippi et al., 2018).
+
+Les potentiels évoqués (visuels, somesthésiques, moteurs) peuvent compléter le bilan en objectivant des atteintes infracliniques et en documentant la dissémination spatiale des lésions.
+
+2.6. Prise en charge thérapeutique actuelle de la sclérose en plaques
+
+La prise en charge thérapeutique de la SEP a connu une révolution majeure au cours des deux dernières décennies, avec l'émergence de traitements modificateurs de la maladie (Disease-Modifying Therapies, DMT) de plus en plus efficaces pour contrôler l'activité inflammatoire et retarder la progression du handicap (de Sèze et al., 2023 ; Moreau, 2023).
+
+On distingue schématiquement les traitements de première ligne (efficacité modérée, profil de tolérance favorable) et les traitements de haute efficacité (efficacité supérieure, profil de risque nécessitant une surveillance renforcée) (Bigaut et al., 2021).
+
+**Les traitements de première ligne** incluent : les interférons bêta (IFN-β-1a et IFN-β-1b), historiquement premiers traitements de fond disponibles ; l'acétate de glatiramère (Copaxone®), immunomodulateur bien toléré ; le tériflunomide (Aubagio®), immunomodulateur oral inhibant la synthèse de pyrimidines (Lebrun-Frénay et al., 2023) ; le diméthyl fumarate (Tecfidera®), modulateur de la voie Nrf2 avec effet immunomodulateur.
+
+**Les traitements de haute efficacité** comprennent : le natalizumab (Tysabri®), anticorps monoclonal humanisé anti-α4-intégrine bloquant le passage des lymphocytes à travers la barrière hémato-encéphalique, remarquablement efficace mais grevé d'un risque de leucoencéphalopathie multifocale progressive (LEMP) nécessitant une stratification du risque selon le statut sérologique anti-virus JC (Calocer et al., 2019) ; les anticorps monoclonaux anti-CD20 (ocrelizumab, rituximab, ofatumumab) induisant une déplétion sélective des lymphocytes B, actuellement considérés parmi les traitements les plus efficaces avec un profil de tolérance globalement favorable (de Sèze et al., 2023) ; les modulateurs des récepteurs de sphingosine-1-phosphate (fingolimod, siponimod, ozanimod, ponesimod) séquestrant les lymphocytes dans les organes lymphoïdes secondaires ; l'alemtuzumab (Lemtrada®), anticorps monoclonal anti-CD52 induisant une déplétion lymphocytaire profonde, réservé aux formes actives réfractaires ; le cladribine (Mavenclad®), agent lymphopéniant oral administré en cure.
+
+La stratégie thérapeutique actuelle privilégie de plus en plus une approche d'escalation précoce ou « hit hard and early », initiant d'emblée un traitement de haute efficacité chez les patients présentant des facteurs pronostiques péjoratifs, afin de prévenir l'accumulation précoce du handicap irréversible (Bigaut et al., 2021 ; Moreau, 2023).
+
+Parallèlement aux DMT, la prise en charge symptomatique occupe une place centrale : traitement de la spasticité par baclofène, tizanidine ou cannabinoïdes (Sativex®) ; gestion de la fatigue par amantadine ou programmes de réadaptation ; traitement des douleurs neuropathiques par antiépileptiques (gabapentine, prégabaline) ou antidépresseurs tricycliques ; prise en charge des troubles vésico-sphinctériens par anticholinergiques, auto-sondages ou toxine botulique ; rééducation fonctionnelle multidisciplinaire (kinésithérapie, ergothérapie, orthophonie) ; accompagnement psychologique et soutien à l'emploi (Maillart, 2023 ; Delaune et al., 2019).
+
+2.7. Concept de stabilisation dans la sclérose en plaques
+
+La notion de « stabilisation » dans le contexte de la SEP mérite une clarification conceptuelle rigoureuse, car elle recouvre des réalités cliniques distinctes et conditionne directement le périmètre d'intervention des différents acteurs de santé, notamment l'IPA.
+
+Dans une acception stricte, une SEP est considérée comme « stabilisée » lorsque le patient ne présente pas de poussée clinique documentée, pas de nouvelle lésion active à l'IRM cérébrale et médullaire, et pas de progression confirmée du handicap sur une période donnée, généralement sur 6 à 12 mois (Jouvenot et al., 2024). Cette stabilité clinico-radiologique, souvent désignée par l'acronyme anglo-saxon NEDA (No Evidence of Disease Activity), constitue l'objectif thérapeutique optimal des traitements modificateurs de la maladie.
+
+Toutefois, il est fondamental de souligner que « stabilisé » ne signifie nullement « guéri » ou « asymptomatique ». Les patients en phase de stabilisation conservent fréquemment des séquelles neurologiques résiduelles issues de poussées antérieures (déficit moteur séquellaire, troubles sensitifs persistants, fatigabilité anormale) et présentent des symptômes invisibles chroniques impactant significativement leur qualité de vie quotidienne (Maillart, 2023 ; Redaelli et al., 2023).
+
+De surcroît, la stabilité clinique apparente peut masquer une neurodégénérescence silencieuse progressive, particulièrement dans les formes secondairement progressives, où l'atrophie cérébrale se poursuit de manière insidieuse en l'absence de poussées inflammatoires manifestes (Filippi et al., 2018). Cette dissociation entre l'activité inflammatoire contrôlée et la progression neurodégénérative constitue l'un des défis thérapeutiques majeurs contemporains.
+
+La surveillance d'une SEP stabilisée nécessite donc un suivi structuré et régulier comprenant : une évaluation clinique neurologique périodique (en général semestrielle ou annuelle selon le profil de risque) avec cotation du handicap par l'échelle EDSS (Expanded Disability Status Scale) ; une surveillance paraclinique par IRM cérébrale et médullaire (rythme annuel ou bisannuel selon le protocole local) ; un suivi biologique pour dépister les effets indésirables des traitements de fond (NFS, bilan hépatique, sérologies infectieuses selon le DMT utilisé) ; une évaluation fonctionnelle et de qualité de vie intégrant les dimensions cognitives, psychologiques et sociales ; un accompagnement éducatif favorisant l'appropriation de la maladie, l'adhérence thérapeutique et l'adaptation du mode de vie (Redaelli et al., 2023 ; Maillart, 2023).
+
+2.8. Constats cliniques et besoins identifiés dans le suivi de la SEP stabilisée
+
+L'analyse de la littérature et des retours d'expérience des centres experts SEP convergent vers l'identification de plusieurs constats majeurs et besoins non satisfaits dans le suivi des patients atteints de SEP stabilisée (Redaelli et al., 2023 ; Blein et al., 2018 ; Maillart, 2023) :
+
+**La fragmentation du parcours de soins** : Malgré l'organisation en réseau des centres de ressources et de compétence SEP (CRC-SEP), le parcours demeure souvent fragmenté entre les consultations neurologiques hospitalières espacées (généralement semestrielles ou annuelles), le suivi en médecine générale et les interventions paramédicales (kinésithérapie, orthophonie, psychologie). Cette fragmentation génère des ruptures de continuité, un défaut de coordination interprofessionnelle et une perte d'information préjudiciables à la qualité globale de la prise en charge (Blein et al., 2018).
+
+**L'insuffisance de disponibilité des neurologues** : La démographie médicale neurologique en France demeure tendue avec d'importantes disparités territoriales. Les délais d'obtention d'une consultation neurologique spécialisée peuvent excéder plusieurs mois dans certaines régions, particulièrement en milieu rural ou semi-rural. Cette raréfaction relative de l'offre neurologique limite l'accès à un suivi rapproché pour les patients stabilisés, dont le suivi est souvent relégué au second plan face aux situations aiguës et complexes (Bourgninaud & Lhote, 2023).
+
+**L'accompagnement insuffisant des symptômes invisibles** : La fatigue chronique, les troubles cognitifs subtils, les perturbations de l'humeur et les douleurs neuropathiques, bien que prévalents et invalidants, font l'objet d'une prise en charge souvent insuffisante dans le cadre des consultations médicales brèves et focalisées sur l'évaluation neurologique standardisée. Les patients expriment un besoin important d'écoute, d'explications et de stratégies adaptatives que le format habituel de consultation médicale ne permet pas toujours de satisfaire (Redaelli et al., 2023 ; Maillart, 2023).
+
+**Les besoins éducatifs et d'empowerment** : L'appropriation de la maladie, la compréhension des traitements et de leurs effets secondaires, l'adhérence thérapeutique au long cours et l'adaptation du mode de vie constituent des enjeux majeurs nécessitant un accompagnement éducatif structuré et répété. Or, l'éducation thérapeutique du patient (ETP), bien que reconnue comme indispensable, reste encore insuffisamment déployée et structurée dans de nombreux centres (Maillart, 2023).
+
+**L'accompagnement psychosocial et du projet de vie** : Les répercussions de la SEP sur la vie professionnelle, familiale, affective et sociale nécessitent un accompagnement holistique dépassant le seul champ biomédical. Les questions relatives au maintien dans l'emploi, à l'aménagement de poste, aux droits sociaux, à la parentalité ou à la sexualité requièrent une approche interdisciplinaire coordonnée (Krysko et al., 2023).
+
+**Le besoin de continuité relationnelle et de référent identifié** : De nombreux patients expriment le besoin de disposer d'un professionnel référent accessible, disponible pour répondre aux questions, orienter en cas de doute symptomatique et assurer une continuité rassurante dans un parcours souvent vécu comme labyrinthique (Redaelli et al., 2023).
+
+Ces constats convergents plaident pour une réorganisation du parcours de soins intégrant des professionnels paramédicaux de haut niveau de compétence, capables d'assurer une interface fonctionnelle entre les consultations spécialisées et la vie quotidienne des patients. C'est précisément dans cette perspective que l'intégration de l'Infirmier en Pratique Avancée prend tout son sens, comme nous le développerons ultérieurement.
+
+« Il n'y a pas de maladies, il n'y a que des malades » rappelait le médecin français Armand Trousseau au XIXe siècle. Cette maxime trouve une résonnance particulière dans la SEP, où la diversité des trajectoires cliniques, des vécus subjectifs et des besoins individuels exige une personnalisation de l'accompagnement que seule une approche véritablement holistique et humaniste peut espérer satisfaire.
+
+
+═══════════════════════════════════════════════════════════════════════════
+III. LES PATHOLOGIES CHRONIQUES STABILISÉES : DÉFINITION, CADRE CONCEPTUEL ET ENJEUX DE SANTÉ PUBLIQUE
+═══════════════════════════════════════════════════════════════════════════
+
+« Chronique » vient du grec chronos, le temps. Une maladie chronique s'inscrit donc fondamentalement dans la durée, transformant la relation au soin d'une logique curative ponctuelle vers une logique d'accompagnement continu. Comprendre le concept de « pathologies chroniques stabilisées » nécessite d'articuler plusieurs niveaux d'analyse : la définition générale des maladies chroniques au sens de l'Organisation Mondiale de la Santé (OMS), la traduction française en catégorie réglementaire de « pathologies chroniques stabilisées », et les enjeux de santé publique sous-jacents justifiant cette catégorisation.
+
+3.1. Les maladies chroniques selon l'Organisation Mondiale de la Santé : définition et ampleur du phénomène
+
+L'Organisation Mondiale de la Santé définit les maladies chroniques, également désignées sous le terme de « maladies non transmissibles » (MNT), comme des affections de longue durée, dont l'évolution est généralement lente et progressive, résultant d'une combinaison de facteurs génétiques, physiologiques, environnementaux et comportementaux (Organisation Mondiale de la Santé [OMS], 2023). Plus précisément, une maladie est considérée comme chronique lorsque sa durée d'évolution excède six mois et qu'elle nécessite une prise en charge médicale continue ou des adaptations du mode de vie sur une période prolongée.
+
+Les principales catégories de MNT identifiées par l'OMS comprennent : les maladies cardiovasculaires (infarctus du myocarde, accidents vasculaires cérébraux, insuffisance cardiaque) ; les cancers ; les maladies respiratoires chroniques (bronchopneumopathie chronique obstructive, asthme) ; le diabète ; les maladies neurodégénératives (maladie d'Alzheimer, maladie de Parkinson) ; les maladies psychiatriques chroniques ; les affections ostéoarticulaires chroniques ; les maladies rénales chroniques (OMS, 2023).
+
+À l'échelle mondiale, les MNT représentent la première cause de mortalité avec 74% des décès annuels, soit 41 millions de décès par an (OMS, 2023). Au-delà de la mortalité, elles constituent la principale source de morbidité, d'incapacité fonctionnelle et d'altération de la qualité de vie. Le poids économique des MNT est colossal : elles génèrent une part prépondérante des dépenses de santé dans les pays développés, avec des coûts directs (soins, hospitalisations, traitements) et indirects (perte de productivité, absentéisme, invalidité) considérables.
+
+En France, environ 20 millions de personnes sont atteintes d'une ou plusieurs maladies chroniques, et les affections de longue durée (ALD) prises en charge à 100% par l'Assurance Maladie concernent plus de 12 millions de bénéficiaires (Haute Autorité de Santé [HAS], 2023). Cette prévalence croissante s'explique par le vieillissement démographique, l'amélioration de la survie grâce aux progrès thérapeutiques, et l'évolution des modes de vie (sédentarité, alimentation, stress).
+
+3.2. Du concept de maladie chronique à celui de « pathologie chronique stabilisée » : la spécificité française
+
+Si le concept de maladie chronique revêt une portée universelle, la notion de « pathologie chronique stabilisée » constitue une spécificité du système de santé français, intimement liée à la création du métier d'Infirmier en Pratique Avancée et à la définition de son périmètre d'intervention.
+
+L'arrêté du 18 juillet 2018, publié au Journal Officiel de la République Française, fixe la liste exhaustive des pathologies chroniques stabilisées prévue à l'article R. 4301-2 du Code de la santé publique (Légifrance, 2018). Cette liste comprend huit entités nosologiques :
+1. Accident vasculaire cérébral (AVC)
+2. Artériopathies chroniques
+3. Cardiopathie et maladie coronaire
+4. Diabète de type 1 et diabète de type 2
+5. Insuffisance respiratoire chronique
+6. Maladie d'Alzheimer et autres démences
+7. Maladie de Parkinson
+8. Épilepsie
+
+Plusieurs éléments méritent d'être soulignés concernant cette liste réglementaire. Premièrement, elle ne recouvre qu'un sous-ensemble restreint des maladies chroniques reconnues par l'OMS et prises en charge en ALD en France. De nombreuses pathologies chroniques fréquentes et invalidantes n'y figurent pas : les maladies auto-immunes systémiques (polyarthrite rhumatoïde, lupus), les maladies inflammatoires chroniques de l'intestin (maladie de Crohn, rectocolite hémorragique), les hépatopathies chroniques, l'insuffisance rénale chronique, le VIH, les cancers en rémission nécessitant un suivi au long cours, et — c'est le cœur de notre problématique — la sclérose en plaques.
+
+Deuxièmement, le critère de « stabilisation » implique que la pathologie, bien que chronique et nécessitant une surveillance continue, ne présente pas de décompensation aiguë nécessitant une intervention médicale urgente ou une hospitalisation imminente. La stabilisation suppose un contrôle symptomatique acceptable, une évolution prévisible et une situation clinique permettant un suivi protocolisé par un professionnel paramédical de haut niveau sous supervision médicale indirecte.
+
+Troisièmement, cette liste n'est pas figée dans le temps. Elle peut théoriquement être amendée par voie réglementaire en fonction de l'évolution des connaissances médicales, des besoins de santé publique et du retour d'expérience du déploiement des IPA. Plusieurs voix s'élèvent actuellement pour plaider en faveur d'une extension de cette liste à d'autres pathologies chroniques, dont potentiellement la sclérose en plaques (Thezenas et al., 2024).
+
+3.3. Les critères implicites de la stabilisation : une lecture clinique et organisationnelle
+
+Bien que l'arrêté de 2018 ne définisse pas explicitement les critères cliniques de la « stabilisation », l'analyse de la littérature professionnelle et des référentiels de compétences IPA permet d'identifier plusieurs critères implicites sous-tendant ce concept (Margat, 2022 ; Berbon, 2023) :
+
+**La prévisibilité évolutive** : Une pathologie stabilisée présente une trajectoire clinique relativement prévisible à court et moyen terme, sans risque majeur de décompensation brutale imprévisible. Cette prévisibilité permet une planification des consultations de suivi selon un rythme protocolisé.
+
+**Le contrôle symptomatique optimal** : Les symptômes majeurs de la maladie sont contrôlés par un traitement de fond dont l'efficacité et la tolérance sont établies. Les adaptations thérapeutiques nécessaires sont marginales et protocolisables.
+
+**L'absence de comorbidités décompensées** : Les éventuelles comorbidités associées sont elles-mêmes stables et contrôlées, ne nécessitant pas d'interventions médicales complexes dans l'immédiat.
+
+**La capacité du patient à l'auto-soin** : Le patient dispose des capacités cognitives et physiques lui permettant de participer activement à la gestion de sa maladie, de reconnaître les signes d'alerte et de solliciter l'aide appropriée en cas de besoin.
+
+**La structuration d'un parcours de soins coordonné** : Un protocole de suivi clair a été établi par le médecin prescripteur (généralement le spécialiste), définissant les objectifs thérapeutiques, les modalités de surveillance clinique et paraclinique, les critères d'alerte justifiant un recours médical direct, et les actes que l'IPA est autorisé à réaliser en autonomie.
+
+3.4. Les enjeux de santé publique justifiant la catégorisation des pathologies chroniques stabilisées
+
+La création de la catégorie réglementaire de « pathologies chroniques stabilisées » répond à plusieurs enjeux convergents de santé publique et d'organisation du système de soins (HAS, 2023 ; Direction Générale de l'Offre de Soins [DGOS], 2020) :
+
+**L'optimisation de l'allocation des ressources médicales** : Face à la pénurie démographique de médecins spécialistes dans certaines disciplines et territoires, il apparaît nécessaire de réorienter le temps médical vers les situations complexes, instables ou nécessitant une expertise diagnostique ou thérapeutique de haut niveau. Le suivi des pathologies stabilisées peut être délégué à des professionnels paramédicaux hautement qualifiés, libérant du temps médical pour les patients en décompensation ou nécessitant des décisions thérapeutiques complexes.
+
+**L'amélioration de l'accessibilité et de la continuité des soins** : En permettant aux IPA d'assurer un suivi longitudinal avec des consultations plus fréquentes et plus longues que les consultations médicales traditionnelles, le modèle améliore l'accessibilité aux soins, particulièrement dans les territoires sous-dotés en offre médicale spécialisée (Bourgninaud & Lhote, 2023).
+
+**La personnalisation et l'humanisation du suivi** : Le modèle IPA, en favorisant la continuité relationnelle avec un professionnel référent identifié, contribue à une meilleure connaissance du patient dans sa globalité bio-psycho-sociale et permet une personnalisation accrue des interventions éducatives et d'accompagnement (Margat, 2022).
+
+**Le renforcement de l'éducation thérapeutique et de l'empowerment** : L'IPA, de par sa formation infirmière initiale et sa spécialisation universitaire, dispose d'une expertise spécifique en éducation thérapeutique du patient (ETP), en accompagnement à l'auto-soin et en soutien à l'adhérence thérapeutique. Cette dimension éducative et autonomisante constitue un levier majeur d'amélioration des résultats cliniques dans les maladies chroniques (Ambrosino, 2019 ; Berbon, 2023).
+
+**La réduction des hospitalisations évitables et des passages aux urgences** : Un suivi rapproché et de qualité des pathologies chroniques stabilisées permet de détecter précocement les signes de décompensation, d'ajuster les traitements en phase initiale de déstabilisation et d'éviter ainsi des hospitalisations en urgence coûteuses et délétères pour les patients (HAS, 2023).
+
+**La valorisation des compétences infirmières et l'attractivité de la profession** : La création du métier d'IPA répond également à un enjeu de reconnaissance et de valorisation des compétences infirmières, offrant une perspective d'évolution de carrière attractive et contribuant à l'attractivité globale de la profession infirmière dans un contexte de pénurie démographique infirmière (Perrin-Niquet & Debout, 2019).
+
+3.5. Les limites et critiques de la notion de « pathologie chronique stabilisée »
+
+Malgré sa pertinence opérationnelle, le concept de « pathologie chronique stabilisée » fait l'objet de plusieurs critiques et interrogations (Chamboredon, 2023 ; Le Cann, 2021) :
+
+**Le caractère restrictif et arbitraire de la liste** : Le choix des huit pathologies retenues apparaît à certains égards arbitraire. Pourquoi ces pathologies et pas d'autres présentant des caractéristiques cliniques et épidémiologiques similaires ? Cette question se pose avec acuité pour la sclérose en plaques, qui présente de nombreuses similitudes avec certaines pathologies listées, notamment la maladie de Parkinson et l'épilepsie.
+
+**La variabilité individuelle de la « stabilisation »** : Une même pathologie peut présenter des profils de stabilité très variables d'un patient à l'autre. Certains patients atteints de diabète, formellement inclus dans la liste, présentent des profils de déséquilibre récurrent bien plus instables que certains patients atteints de SEP sous traitement de haute efficacité parfaitement contrôlée. La stabilisation n'est donc pas tant une propriété intrinsèque de la pathologie qu'une caractéristique individuelle et temporelle du patient.
+
+**Le risque de rigidification des périmètres professionnels** : Certains professionnels, médecins comme infirmiers, craignent que la définition stricte de listes de pathologies ne rigidifie les périmètres d'intervention et n'empêche une adaptation pragmatique aux besoins réels des patients et des territoires (Perrin-Niquet & Debout, 2019).
+
+Ces limites plaident pour une révision régulière de la liste réglementaire et pour une réflexion approfondie sur les critères d'inclusion de nouvelles pathologies, dans une logique d'amélioration continue de l'organisation des soins chroniques.
+
+
+[SUITE DU DOCUMENT CI-DESSOUS - PARTIE 2/3]
